@@ -4,7 +4,7 @@ from typing import List, Dict, Optional, Any, Union
 
 app = FastAPI(
     title="SAP Table DDIC Assessment — S/4HANA Readiness Checks",
-    version="1.2"
+    version="1.3"
 )
 
 # --- Rule descriptions ---
